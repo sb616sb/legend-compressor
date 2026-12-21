@@ -1,0 +1,13 @@
+# Test and temporary output
+tests/runs/
+tmp/
+dist/传奇无损压缩输出/
+
+# Editor and OS files
+.vs/
+*.user
+*.suo
+*.pdb
+Thumbs.db
+desktop.ini
+.DS_Store
